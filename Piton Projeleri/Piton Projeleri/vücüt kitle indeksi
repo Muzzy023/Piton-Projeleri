@@ -1,0 +1,30 @@
+
+
+# Kullanýcýdan veri alýyoruz
+isim = input("Ýsim giriniz: ")  # Kullanýcýnýn adýný alýyoruz
+kilo = float(input("Kilo giriniz (kg): "))  # Kullanýcýnýn kilosunu alýyoruz
+boy = int(input("Boy giriniz (cm): ")) / 100  # Boyu cm olarak alýp metreye dönüþtürüyoruz
+
+# VKÝ Hesaplama: VKÝ = Kilo / Boy^2
+vki = round(kilo / (boy ** 2), 2)  # Sonucu virgülden sonra 2 basamaða yuvarlýyoruz
+
+# VKÝ aralýklarýna göre mesajlar ekliyoruz
+if vki < 18.5:
+    durum = "Zayýf"
+elif 18.5 <= vki < 24.9:
+    durum = "Normal kilolu"
+elif 25 <= vki < 29.9:
+    durum = "Fazla kilolu"
+else:
+    durum = "Obez"
+
+# Hesaplanan vücut kitle indeksi ve durumu bir sözlükte saklýyoruz
+kisi = {isim: {"Vücut Kitle Ýndeksi": vki, "Durum": durum}}
+
+# Sonuç yazdýrýyoruz
+print(f"{list(kisi.keys())[0]} - VKÝ: {list(kisi.values())[0]['Vücut Kitle Ýndeksi']} - Durum: {list(kisi.values())[0]['Durum']}")
+
+
+
+
+

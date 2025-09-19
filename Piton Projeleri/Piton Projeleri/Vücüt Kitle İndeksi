@@ -1,0 +1,28 @@
+
+kisiler = []
+
+isim = input("Ýsim giriniz: ")
+kilo = float(input("Kilo giriniz: "))
+boy = int(input("Boy giriniz (cm): ")) / 100
+vki = round(kilo/((boy)**2), 2)
+kisi = {isim:vki}
+kisiler.append(kisi)
+
+isim = input("Ýsim giriniz: ")
+kilo = float(input("Kilo giriniz: "))
+boy = int(input("Boy giriniz (cm): ")) / 100
+vki = round(kilo/((boy)**2), 2)
+kisi = {isim:vki}
+kisiler.append(kisi)
+
+isim = input("Ýsim giriniz: ")
+kilo = float(input("Kilo giriniz: "))
+boy = int(input("Boy giriniz (cm): ")) / 100
+vki = round(kilo/((boy)**2), 2)
+kisi = {isim:vki}
+kisiler.append(kisi)
+
+print(list(kisiler[0].keys())[0],list(kisiler[0].values())[0])
+print(list(kisiler[1].keys())[0],list(kisiler[1].values())[0])
+print(list(kisiler[2].keys())[0],list(kisiler[2].values())[0])
+
